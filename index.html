@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriel Schincariol | Software Engineer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo"><span class="gradient-text">GS</span></div>
+        <div class="nav-actions">
+          <select id="languageSelector" class="language-selector" aria-label="Select language">
+            <option value="pt-BR">PT</option>
+            <option value="en">EN</option>
+          </select>
+          <a href="https://www.linkedin.com/in/gabrielschincariol" target="_blank" class="btn btn-header" data-i18n="nav.linkedin">LinkedIn</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="tech-badges-wrapper">
+        <span class="tech-badge">.NET</span>
+        <span class="tech-badge">Angular</span>
+        <span class="tech-badge">C#</span>
+        <span class="tech-badge">React</span>
+      </div>
+      <h1><span class="gradient-text">Gabriel Schincariol</span></h1>
+      <p data-i18n="hero.description">Ajudo empresas a construir <strong data-i18n="hero.descriptionStrong1">sistemas distribuídos de alta escala</strong>, com foco
+        em <strong data-i18n="hero.descriptionStrong2">confiabilidade</strong>, <strong data-i18n="hero.descriptionStrong3">performance</strong> e <strong data-i18n="hero.descriptionStrong4">segurança</strong>.
+      </p>
+      <div class="hero-cta-wrapper">
+        <a href="mailto:gschin11@gmail.com" class="btn" data-i18n="hero.cta">Entre em Contato</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="about.title">Engenharia & Impacto</h2>
+      <div class="impact-grid">
+        <div class="card">
+          <h3 data-i18n="about.card1.title">Arquitetura Distribuída</h3>
+          <p data-i18n="about.card1.description">Projeto, evolução e operação de arquiteturas distribuídas baseadas em microsserviços, garantindo alta
+            disponibilidade, observabilidade e tolerância a falhas.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="about.card2.title">Referência Técnica</h3>
+          <p data-i18n="about.card2.description">Atuação como referência técnica no time, apoiando decisões de arquitetura, code reviews, definição de boas
+            práticas e mentoria contínua.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="about.card3.title">Delivery & Qualidade</h3>
+          <p data-i18n="about.card3.description">Pipelines CI/CD robustos, testes em múltiplas camadas e monitoramento ativo — sempre conectados a métricas
+            de negócio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="experience-section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="experience.title">Trajetória</h2>
+
+      <div class="timeline-container">
+        <div class="timeline-item">
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <a href="https://www.xpinc.com/" target="_blank" rel="noopener noreferrer">
+              <img src="imgs/xpLogo.jpg" alt="XP Inc." class="timeline-logo">
+              </a>
+              <div class="timeline-content">
+                <h3 data-i18n="experience.xp.role">Software Engineer Fullstack</h3>
+                <h4 data-i18n="experience.xp.company">XP Inc.</h4>
+              </div>
+              <div class="timeline-date" data-i18n="experience.xp.date">Out 2024 - Atual</div>
+            </div>
+            <ul>
+              <li data-i18n="experience.xp.desc1">Atuação em sistemas críticos de cobrança com alto volume transacional (50k - 100k msgs/dia).</li>
+              <li data-i18n="experience.xp.desc2">Engenharia Crítica: Migração de Central de Cobrança, focando em escalabilidade e permissionamento.
+              </li>
+              <li data-i18n="experience.xp.desc3">Qualidade: Implementação de pirâmide de testes completa (Unitários, Integrados, Funcionais e E2E).
+              </li>
+              <li data-i18n="experience.xp.desc4">Liderança Técnica: Apoio técnico e onboarding de novos desenvolvedores, garantindo alinhamento
+                arquitetural.</li>
+            </ul>
+            <div class="timeline-tech">
+              <span class="tech-tag">.NET Core</span>
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Kafka</span>
+              <span class="tech-tag">Redis</span>
+              <span class="tech-tag">Azure</span>
+              <span class="tech-tag">Microservices</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <a href="https://fagrontech.com.br/" target="_blank" rel="noopener noreferrer">
+              <img src="imgs/fagronLogo.jpg" alt="Fagron Tech" class="timeline-logo">
+              </a>
+              <div class="timeline-content">
+                <h3 data-i18n="experience.fagron.role">Software Engineer Fullstack</h3>
+                <h4 data-i18n="experience.fagron.company">Fagron Tech</h4>
+              </div>
+              <div class="timeline-date" data-i18n="experience.fagron.date">Fev 2022 - Out 2024</div>
+            </div>
+            <ul>
+              <li data-i18n="experience.fagron.desc1">Atuação no core da aplicação para farmácias de manipulação.</li>
+              <li data-i18n="experience.fagron.desc2">Core Business: Garantia da exatidão em cálculos sensíveis e manutenção de regras de negócio críticas.
+              </li>
+              <li data-i18n="experience.fagron.desc3">Projetos de Destaque: Implementação do "Rótulo Gráfico" e integração de Hardware (balanças e
+                impressoras).</li>
+              <li data-i18n="experience.fagron.desc4">Mentoria: Treinamento e suporte para acelerar a curva de aprendizado do time.</li>
+            </ul>
+            <div class="timeline-tech">
+              <span class="tech-tag">.NET</span>
+              <span class="tech-tag">Angular</span>
+              <span class="tech-tag">Typescript</span>
+              <span class="tech-tag">SQL Server</span>
+              <span class="tech-tag">CosmosDB</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">RabbitMQ</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <a href="https://facul.io/" target="_blank" rel="noopener noreferrer">
+              <img src="imgs/faculIv2Logo.png" alt="Facul Iv2" class="timeline-logo">
+              </a>
+              <div class="timeline-content">
+                <h3 data-i18n="experience.iv2.role">Intern Software Engineer</h3>
+                <h4 data-i18n="experience.iv2.company">Faculdade Iv2</h4>
+              </div>
+              <div class="timeline-date" data-i18n="experience.iv2.date">Jun 2021 - Jan 2022</div>
+            </div>
+            <ul>
+              <li data-i18n="experience.iv2.desc1">Desenvolvimento de sistemas utilizando Angular, .NET e Firebase.</li>
+              <li data-i18n="experience.iv2.desc2">Criação de documentação técnica e apoio na formação de novos devs.</li>
+            </ul>
+            <div class="timeline-tech">
+              <span class="tech-tag">Angular</span>
+              <span class="tech-tag">.NET</span>
+              <span class="tech-tag">C#</span>
+              <span class="tech-tag">Firebase</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="skills-section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="skills.title">Tech Stack</h2>
+      <div class="skills-wrapper">
+        <span class="skill-pill">C# / .NET</span>
+        <span class="skill-pill">React</span>
+        <span class="skill-pill">Angular</span>
+        <span class="skill-pill">Javascript</span>
+        <span class="skill-pill">Typescript</span>
+        <span class="skill-pill">Kafka</span>
+        <span class="skill-pill">RabbitMQ</span>
+        <span class="skill-pill">Redis</span>
+        <span class="skill-pill">SQL Server</span>
+        <span class="skill-pill">CosmosDB</span>
+        <span class="skill-pill">MongoDB</span>
+        <span class="skill-pill">Azure Cloud</span>
+        <span class="skill-pill">Docker / Kubernetes</span>
+        <span class="skill-pill">CI/CD</span>
+        <span class="skill-pill">AKS</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="awards-section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="awards.title">Reconhecimentos</h2>
+      <div class="carousel-container">
+        <button class="carousel-nav prev awards-prev" aria-label="Anterior" data-i18n-aria-label="awards.carousel.prev">‹</button>
+        <div class="carousel-wrapper">
+          <div class="carousel-track" id="awardsCarousel">
+            <a href="https://drive.google.com/file/d/1E3GCVPbfPZm8JCkVt9C_rTi3PdWZUVkk/view?usp=sharing" target="_blank"
+              rel="noopener noreferrer" class="certificate-card">
+              <div class="award-icon-wrapper">
+          <span class="award-icon">🏆</span>
+        </div>
+              <div class="certificate-info">
+                <h3 data-i18n="awards.globalSolution2024">Campeão Global Solution</h3>
+                <span class="certificate-org">FIAP 2024</span>
+        </div>
+            </a>
+            <a href="https://drive.google.com/file/d/1WhmI8JvRENRgYIxms_556WvyIr-FGwxe/view?usp=sharing" target="_blank"
+              rel="noopener noreferrer" class="certificate-card">
+              <div class="award-icon-wrapper">
+          <span class="award-icon">🥇</span>
+        </div>
+              <div class="certificate-info">
+                <h3 data-i18n="awards.next2024">Campeão NEXT</h3>
+                <span class="certificate-org">Manage Engine - FIAP 2024</span>
+        </div>
+            </a>
+            <a href="https://drive.google.com/file/d/1QVdN_MpV58lpRpybxw_o0HbJukFT22Bw/view?usp=sharing" target="_blank"
+              rel="noopener noreferrer" class="certificate-card">
+              <div class="award-icon-wrapper">
+                <span class="award-icon">🥈</span>
+        </div>
+              <div class="certificate-info">
+                <h3 data-i18n="awards.next2nd2025">2º Lugar - NEXT</h3>
+                <span class="certificate-org">Reply - FIAP 2025</span>
+              </div>
+            </a>
+            <a href="https://drive.google.com/file/d/1azqtl-WieunrelGaWSJOmMSyAO05KMKZ/view?usp=sharing" target="_blank"
+              rel="noopener noreferrer" class="certificate-card">
+              <div class="award-icon-wrapper">
+                <span class="award-icon">🥈</span>
+              </div>
+              <div class="certificate-info">
+                <h3 data-i18n="awards.next2nd2023">2º Lugar - NEXT</h3>
+                <span class="certificate-org">PaloAlto - FIAP 2023</span>
+              </div>
+            </a>
+            <a href="https://drive.google.com/file/d/1nF6Nh4YPugE0HtmOjjawFMEFvzs6Kpk3/view?usp=sharing" target="_blank"
+              rel="noopener noreferrer" class="certificate-card">
+              <div class="award-icon-wrapper">
+                <span class="award-icon">🥈</span>
+              </div>
+              <div class="certificate-info">
+                <h3 data-i18n="awards.globalSolution2nd2022">2º Lugar - Global Solution</h3>
+                <span class="certificate-org">Bayer - FIAP 2022</span>
+              </div>
+            </a>
+            <a href="https://drive.google.com/file/d/15EVO-2kiU1ada1u3ghKsA7-Q_G8Jo2tH/view?usp=sharing" target="_blank"
+              rel="noopener noreferrer" class="certificate-card">
+              <div class="award-icon-wrapper">
+                <span class="award-icon">🏅</span>
+              </div>
+              <div class="certificate-info">
+                <h3 data-i18n="awards.obmep2021">15º Programa de Iniciação Científica</h3>
+                <span class="certificate-org">OBMEP - IMPA 2021</span>
+              </div>
+            </a>
+            <a href="javascript:void(0)" rel="noopener noreferrer" class="certificate-card">
+              <div class="award-icon-wrapper">
+                <span class="award-icon">🏅</span>
+              </div>
+              <div class="certificate-info">
+                <h3 data-i18n="awards.obmep2019">Menção Honrosa OBMEP 2019</h3>
+                <span class="certificate-org">OBMEP - IMPA 2019</span>
+              </div>
+            </a>
+            <a href="javascript:void(0)" rel="noopener noreferrer" class="certificate-card">
+              <div class="award-icon-wrapper">
+                <span class="award-icon">🏅</span>
+              </div>
+              <div class="certificate-info">
+                <h3 data-i18n="awards.obmep2015">Menção Honrosa OBMEP 2015</h3>
+                <span class="certificate-org">OBMEP - IMPA 2015</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <button class="carousel-nav next awards-next" aria-label="Próximo" data-i18n-aria-label="awards.carousel.next">›</button>
+        <div class="carousel-dots" id="awardsDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="certificates-section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="certificates.title">Certificados & Especializações</h2>
+      <div class="carousel-container">
+        <button class="carousel-nav prev" aria-label="Anterior" data-i18n-aria-label="certificates.carousel.prev">‹</button>
+        <div class="carousel-wrapper">
+          <div class="carousel-track" id="certificateCarousel">
+            <a href="https://www.fiap.com.br/graduacao/bacharelado/sistemas-de-informacao/" target="_blank"
+              rel="noopener noreferrer" class="certificate-card">
+              <img src="imgs/fiapLogo.jpg" alt="FIAP" class="certificate-logo">
+              <div class="certificate-info">
+                <h3 data-i18n="certificates.fiapDegree">Sistemas de Informação</h3>
+                <span class="certificate-org">FIAP (2022 - 2025)</span>
+              </div>
+            </a>
+            <a href="https://drive.google.com/file/d/1YV7wxEoJ5EJBM98fajK833KhrPGLBzv5/view?usp=sharing" target="_blank"
+              class="certificate-card">
+              <img src="imgs/xpLogo.jpg" alt="XP Inc." class="certificate-logo">
+              <div class="certificate-info">
+                <h3 data-i18n="certificates.securityChampion">Security Champion</h3>
+                <span class="certificate-org">XP Inc.</span>
+              </div>
+            </a>
+            <a href="https://drive.google.com/file/d/1uqS3uf7bR0NFhyrH3L2yDFjnUxWJCKcU/view?usp=sharing" target="_blank"
+              class="certificate-card">
+              <img src="imgs/vssummitLogo.jpg" alt="VSSUMMIT" class="certificate-logo">
+              <div class="certificate-info">
+                <h3 data-i18n="certificates.vssummit">Participação no VSSUMMIT 2023</h3>
+                <span class="certificate-org">VSSUMMIT - Visual Studio Summit</span>
+              </div>
+            </a>
+            <a href="https://drive.google.com/file/d/1eoY_23b7quHcnij0sudnzZkAHGsixChO/view?usp=sharing" target="_blank"
+              class="certificate-card">
+              <img src="imgs/ciscoLogo.jpg" alt="Cisco" class="certificate-logo">
+              <div class="certificate-info">
+                <h3 data-i18n="certificates.cisco">IT Essentials</h3>
+                <span class="certificate-org">Cisco</span>
+              </div>
+            </a>
+            <a href="https://drive.google.com/file/d/15EVO-2kiU1ada1u3ghKsA7-Q_G8Jo2tH/view?usp=sharing" target="_blank"
+              class="certificate-card">
+              <img src="imgs/impaLogo.jpg" alt="IMPA" class="certificate-logo">
+              <div class="certificate-info">
+                <h3 data-i18n="certificates.obmep">15º Projeto de Iniciação Científica da OBMEP</h3>
+                <span class="certificate-org">IMPA</span>
+              </div>
+            </a>
+            <a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-6de1a93f-321b-4027-af5b-2742303bb283.pdf"
+              target="_blank" class="certificate-card">
+              <img src="imgs/udemyLogo.jpg" alt="Udemy" class="certificate-logo">
+              <div class="certificate-info">
+                <h3 data-i18n="certificates.udemy">Rxjs + Angular Material</h3>
+                <span class="certificate-org">Udemy</span>
+              </div>
+            </a>
+            <a href="https://on.fiap.com.br/pluginfile.php/1/local_nanocourses/certificado_nanocourse/88809/78353e2be06b072c8169ea6da4585cf4/certificado.png"
+              target="_blank" class="certificate-card">
+              <img src="imgs/fiapLogo.jpg" alt="FIAP" class="certificate-logo">
+              <div class="certificate-info">
+                <h3 data-i18n="certificates.fiapNet">Desenvolvimento .NET</h3>
+                <span class="certificate-org">FIAP</span>
+              </div>
+            </a>
+            <a href="https://drive.google.com/file/d/14Z3Wvg6ysyit4dTmJKCm7hBY-k6YUgIu/view?usp=sharing" target="_blank"
+              class="certificate-card">
+              <img src="imgs/g4educacaoLogo.jpg" alt="G4 Educação" class="certificate-logo">
+              <div class="certificate-info">
+                <h3 data-i18n="certificates.g4">Liderança de Alta performance</h3>
+                <span class="certificate-org">G4 Educação</span>
+              </div>
+            </a>
+            <a href="https://drive.google.com/file/d/1n7hiAZTyP0oK1JX5icyBvzkBK4oImoE6/view?usp=sharing" target="_blank"
+              class="certificate-card">
+              <img src="imgs/faculIv2Logo.png" alt="Facul Iv2" class="certificate-logo">
+              <div class="certificate-info">
+                <h3 data-i18n="certificates.iv2">Bootcamp Angular + Firebase + Google Cloud</h3>
+                <span class="certificate-org">facul iv2</span>
+              </div>
+            </a>
+            <a href="https://drive.google.com/file/d/1n1sqSGVbE4BUKsdz7GIOgNxFc7gXlZ2t/view?usp=sharing" target="_blank"
+              class="certificate-card">
+              <img src="imgs/coderLogo.jpg" alt="Cod3r" class="certificate-logo">
+              <div class="certificate-info">
+                <h3 data-i18n="certificates.cod3r">Angular Essencial</h3>
+                <span class="certificate-org">Cod3r</span>
+              </div>
+            </a>
+            <a href="https://cursos.alura.com.br/certificate/221865b0-52d5-48d2-8778-11120db6a42b?lang" target="_blank"
+              class="certificate-card">
+              <img src="imgs/aluraLogo.jpg" alt="Alura" class="certificate-logo">
+              <div class="certificate-info">
+                <h3 data-i18n="certificates.alura">Redes: dos conceitos iniciais à criação de uma intranet</h3>
+                <span class="certificate-org">Alura</span>
+              </div>
+            </a>
+            <a href="https://on.fiap.com.br/pluginfile.php/1/local_nivelamento/certificado_nivelamento/39/fce676f15b422feead07f24a8f5df6d0/certificado.png"
+              target="_blank" class="certificate-card">
+              <img src="imgs/fiapLogo.jpg" alt="FIAP" class="certificate-logo">
+              <div class="certificate-info">
+                <h3 data-i18n="certificates.fiapLogic">Lógica de programação</h3>
+                <span class="certificate-org">FIAP</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <button class="carousel-nav next" aria-label="Próximo" data-i18n-aria-label="certificates.carousel.next">›</button>
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container articles-section">
+    <h2 class="section-title"><span data-i18n="articles.title">Artigos Recentes</span></h2>
+    <div id="medium-posts" class="impact-grid">
+      <p class="loading-text" data-i18n="articles.loading">Carregando artigos...</p>
+    </div>
+    <div class="medium-link-wrapper">
+      <a href="https://medium.com/@gschin11" target="_blank" class="btn" data-i18n="articles.viewAll">Ver todos no Medium</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/gabrielschincariol" target="_blank">LinkedIn</a>
+        <a href="mailto:gschin11@gmail.com">Email</a>
+        <a href="https://github.com/schin0" target="_blank">GitHub</a>
+      </div>
+      <p class="footer-copyright" data-i18n="footer.copyright">&copy; 2026 Gabriel Schincariol. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <div class="scroll-progress"></div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
